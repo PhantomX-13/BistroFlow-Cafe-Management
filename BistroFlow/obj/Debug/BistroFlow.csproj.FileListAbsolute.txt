@@ -1,0 +1,10 @@
+D:\Pranjoy\BistroFlow\BistroFlow\bin\Debug\BistroFlow.exe.config
+D:\Pranjoy\BistroFlow\BistroFlow\bin\Debug\BistroFlow.exe
+D:\Pranjoy\BistroFlow\BistroFlow\bin\Debug\BistroFlow.pdb
+D:\Pranjoy\BistroFlow\BistroFlow\obj\Debug\BistroFlow.csproj.AssemblyReference.cache
+D:\Pranjoy\BistroFlow\BistroFlow\obj\Debug\BistroFlow.Properties.Resources.resources
+D:\Pranjoy\BistroFlow\BistroFlow\obj\Debug\BistroFlow.csproj.GenerateResource.cache
+D:\Pranjoy\BistroFlow\BistroFlow\obj\Debug\BistroFlow.csproj.CoreCompileInputs.cache
+D:\Pranjoy\BistroFlow\BistroFlow\obj\Debug\BistroFlow.exe
+D:\Pranjoy\BistroFlow\BistroFlow\obj\Debug\BistroFlow.pdb
+D:\Pranjoy\BistroFlow\BistroFlow\obj\Debug\BistroFlow.LoginForm.resources

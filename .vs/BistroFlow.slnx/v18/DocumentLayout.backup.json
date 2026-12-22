@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Pranjoy\\BistroFlow\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7B84B611-0B35-4D22-A157-2F143B3A6DAC}|BistroFlow\\BistroFlow.csproj|D:\\Pranjoy\\BistroFlow\\bistroflow\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B84B611-0B35-4D22-A157-2F143B3A6DAC}|BistroFlow\\BistroFlow.csproj|solutionrelative:bistroflow\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B84B611-0B35-4D22-A157-2F143B3A6DAC}|BistroFlow\\BistroFlow.csproj|D:\\Pranjoy\\BistroFlow\\bistroflow\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7B84B611-0B35-4D22-A157-2F143B3A6DAC}|BistroFlow\\BistroFlow.csproj|solutionrelative:bistroflow\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B84B611-0B35-4D22-A157-2F143B3A6DAC}|BistroFlow\\BistroFlow.csproj|D:\\Pranjoy\\BistroFlow\\bistroflow\\employeeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7B84B611-0B35-4D22-A157-2F143B3A6DAC}|BistroFlow\\BistroFlow.csproj|solutionrelative:bistroflow\\employeeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B84B611-0B35-4D22-A157-2F143B3A6DAC}|BistroFlow\\BistroFlow.csproj|D:\\Pranjoy\\BistroFlow\\bistroflow\\managerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7B84B611-0B35-4D22-A157-2F143B3A6DAC}|BistroFlow\\BistroFlow.csproj|solutionrelative:bistroflow\\managerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B84B611-0B35-4D22-A157-2F143B3A6DAC}|BistroFlow\\BistroFlow.csproj|D:\\Pranjoy\\BistroFlow\\bistroflow\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7B84B611-0B35-4D22-A157-2F143B3A6DAC}|BistroFlow\\BistroFlow.csproj|solutionrelative:bistroflow\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B84B611-0B35-4D22-A157-2F143B3A6DAC}|BistroFlow\\BistroFlow.csproj|D:\\Pranjoy\\BistroFlow\\bistroflow\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B84B611-0B35-4D22-A157-2F143B3A6DAC}|BistroFlow\\BistroFlow.csproj|solutionrelative:bistroflow\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B84B611-0B35-4D22-A157-2F143B3A6DAC}|BistroFlow\\BistroFlow.csproj|D:\\Pranjoy\\BistroFlow\\bistroflow\\loginform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{7B84B611-0B35-4D22-A157-2F143B3A6DAC}|BistroFlow\\BistroFlow.csproj|solutionrelative:bistroflow\\loginform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B84B611-0B35-4D22-A157-2F143B3A6DAC}|BistroFlow\\BistroFlow.csproj|D:\\Pranjoy\\BistroFlow\\bistroflow\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B84B611-0B35-4D22-A157-2F143B3A6DAC}|BistroFlow\\BistroFlow.csproj|solutionrelative:bistroflow\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginForm.resx",
+              "DocumentMoniker": "D:\\Pranjoy\\BistroFlow\\BistroFlow\\LoginForm.resx",
+              "RelativeDocumentMoniker": "BistroFlow\\LoginForm.resx",
+              "ToolTip": "D:\\Pranjoy\\BistroFlow\\BistroFlow\\LoginForm.resx",
+              "RelativeToolTip": "BistroFlow\\LoginForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-12-22T09:54:54.769Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Pranjoy\\BistroFlow\\BistroFlow\\User.cs",
+              "RelativeDocumentMoniker": "BistroFlow\\User.cs",
+              "ToolTip": "D:\\Pranjoy\\BistroFlow\\BistroFlow\\User.cs",
+              "RelativeToolTip": "BistroFlow\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T09:52:55.837Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "D:\\Pranjoy\\BistroFlow\\BistroFlow\\LoginForm.cs",
+              "RelativeDocumentMoniker": "BistroFlow\\LoginForm.cs",
+              "ToolTip": "D:\\Pranjoy\\BistroFlow\\BistroFlow\\LoginForm.cs",
+              "RelativeToolTip": "BistroFlow\\LoginForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T09:47:03.255Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeForm.cs [Design]",
+              "DocumentMoniker": "D:\\Pranjoy\\BistroFlow\\BistroFlow\\EmployeeForm.cs",
+              "RelativeDocumentMoniker": "BistroFlow\\EmployeeForm.cs",
+              "ToolTip": "D:\\Pranjoy\\BistroFlow\\BistroFlow\\EmployeeForm.cs [Design]",
+              "RelativeToolTip": "BistroFlow\\EmployeeForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T09:09:50.412Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ManagerForm.cs [Design]",
+              "DocumentMoniker": "D:\\Pranjoy\\BistroFlow\\BistroFlow\\ManagerForm.cs",
+              "RelativeDocumentMoniker": "BistroFlow\\ManagerForm.cs",
+              "ToolTip": "D:\\Pranjoy\\BistroFlow\\BistroFlow\\ManagerForm.cs [Design]",
+              "RelativeToolTip": "BistroFlow\\ManagerForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T09:09:23.564Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "D:\\Pranjoy\\BistroFlow\\BistroFlow\\LoginForm.cs",
+              "RelativeDocumentMoniker": "BistroFlow\\LoginForm.cs",
+              "ToolTip": "D:\\Pranjoy\\BistroFlow\\BistroFlow\\LoginForm.cs [Design]",
+              "RelativeToolTip": "BistroFlow\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T08:21:54.436Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegisterForm.cs [Design]",
+              "DocumentMoniker": "D:\\Pranjoy\\BistroFlow\\BistroFlow\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "BistroFlow\\RegisterForm.cs",
+              "ToolTip": "D:\\Pranjoy\\BistroFlow\\BistroFlow\\RegisterForm.cs [Design]",
+              "RelativeToolTip": "BistroFlow\\RegisterForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T09:08:57.729Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DbConnection.cs",
+              "DocumentMoniker": "D:\\Pranjoy\\BistroFlow\\BistroFlow\\DbConnection.cs",
+              "RelativeDocumentMoniker": "BistroFlow\\DbConnection.cs",
+              "ToolTip": "D:\\Pranjoy\\BistroFlow\\BistroFlow\\DbConnection.cs",
+              "RelativeToolTip": "BistroFlow\\DbConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T09:03:29.899Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
