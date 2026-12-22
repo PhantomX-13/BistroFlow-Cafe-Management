@@ -8,3 +8,4 @@ D:\Pranjoy\BistroFlow\BistroFlow\obj\Debug\BistroFlow.csproj.CoreCompileInputs.c
 D:\Pranjoy\BistroFlow\BistroFlow\obj\Debug\BistroFlow.exe
 D:\Pranjoy\BistroFlow\BistroFlow\obj\Debug\BistroFlow.pdb
 D:\Pranjoy\BistroFlow\BistroFlow\obj\Debug\BistroFlow.LoginForm.resources
+D:\Pranjoy\BistroFlow\BistroFlow\obj\Debug\BistroFlow.RegisterForm.resources

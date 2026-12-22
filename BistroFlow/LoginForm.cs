@@ -22,7 +22,7 @@ namespace BistroFlow
             int id;
             if (!int.TryParse(txtUserId.Text, out id) || txtPassword.Text == "")
             {
-                MessageBox.Show("Valid User ID ar Password din");
+                MessageBox.Show("Please enter a valid User ID and Password.");
                 return;
             }
 
@@ -51,7 +51,7 @@ namespace BistroFlow
 
                 if (user == null)
                 {
-                    MessageBox.Show("ID ba Password mile nai. Account na thakle Register korun.");
+                    MessageBox.Show("Incorrect User ID or Password. If you don't have an account, please register.");
                     btnRegister.Visible = true;
                     return;
                 }

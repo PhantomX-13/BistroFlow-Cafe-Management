@@ -16,6 +16,6 @@ namespace BistroFlow
 
     public class Employee : User
     {
-        public override Form OpenDashboard() { return new EmployeeForm(); }
+        public override Form OpenDashboard() { return new EmployeeForm(UserId); }
     }
 }
